@@ -16,6 +16,8 @@ I lead user research and design end to end, from the first interview to a workin
 
 I build my own prototypes with AI-assisted programming.
 
+I studied fine art in Syria but did not graduate. My bachelor’s degree is in communication and media.
+
 5 years in UX and product design.
 
 2012 start of my visual design work.
@@ -202,17 +204,17 @@ Nuxsol is my own company, and it sells websites that AI systems can read. A comp
 
 ## Career record
 
+### Founder, Vellutto · Netherlands
+
+Jan 2025 to present
+
+I founded Vellutto, a European online store for pressure-profiling espresso machines and coffee equipment. I lead its product strategy, customer research and digital product design, with the build run through Map-It.
+
 ### Product Design Lead, Map-It · Netherlands, remote
 
 Jul 2022 to present
 
 My independent design consultancy. I lead product design and run projects from first concept to launch, working directly with business owners, shareholders and developers to set product priorities, research with users, design the interface and oversee the build.
-
-### Product Design Lead & Founder, Vellutto · Netherlands
-
-Jan 2025 to present
-
-I founded Vellutto, a European online store for pressure-profiling espresso machines and coffee equipment. I lead its product strategy, customer research and digital product design, with the build run through Map-It.
 
 ### Co-founder, Finesse Media Production · Budapest, Hungary
 
@@ -237,8 +239,8 @@ Nov 2012 to Nov 2014
 ## Education
 
 - Bachelor of Social Science, Communication and Media Studies, University of Dunaújváros, Hungary, 2018 to 2022; evaluated by Nuffic as comparable to a Dutch HBO bachelor’s degree.
-- Diploma, Cinematic Science and Arts, ASBU Training Center, 2016 to 2017.
-- Bachelor of Fine Arts, specialisation in Visual Communication, Damascus University, Syria, 2011 to 2015.
+- Diploma, Cinematic Science and Arts, ASBU Training Center, 2015 to 2016.
+- Fine Arts, Design and Visual Communications, Damascus University, Syria, 2011 to 2016. Studied, not graduated.
 
 ## Languages
 

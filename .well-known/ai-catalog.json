@@ -1,0 +1,30 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Amro Albadich"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:amroalbadich.eu:site:mcp",
+      "displayName": "Amro Albadich, portfolio (MCP server)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://amroalbadich.eu/mcp/server-card",
+      "representativeQueries": [
+        "Who is Amro Albadich?",
+        "Which projects has Amro Albadich led?",
+        "What roles is Amro Albadich open to?"
+      ]
+    },
+    {
+      "identifier": "urn:air:amroalbadich.eu:amro-albadich-portfolio:skill",
+      "displayName": "Working with amroalbadich.eu",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://amroalbadich.eu/.well-known/agent-skills/amro-albadich-portfolio/SKILL.md",
+      "representativeQueries": [
+        "How do I contact Amro Albadich for a role?",
+        "Read the portfolio of Amro Albadich as Markdown",
+        "Search the portfolio for usability testing"
+      ]
+    }
+  ]
+}

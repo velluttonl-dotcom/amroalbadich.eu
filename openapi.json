@@ -1,0 +1,78 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "amroalbadich.eu read API",
+    "version": "1.0.0",
+    "description": "The text of the portfolio for assistants. Read-only, no sign-in."
+  },
+  "servers": [
+    {
+      "url": "https://amroalbadich.eu"
+    }
+  ],
+  "paths": {
+    "/site.json": {
+      "get": {
+        "summary": "The page as data",
+        "responses": {
+          "200": {
+            "description": "Profile, projects, career record and contact details",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/index.md": {
+      "get": {
+        "summary": "The page as Markdown",
+        "responses": {
+          "200": {
+            "description": "Markdown",
+            "content": {
+              "text/markdown": {}
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/search": {
+      "get": {
+        "summary": "Search the page",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "The words to look for"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The parts that match best",
+            "content": {
+              "text/markdown": {}
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "A short guide to the site",
+        "responses": {
+          "200": {
+            "description": "Markdown",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

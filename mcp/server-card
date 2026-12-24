@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "eu.amroalbadich/site",
+  "version": "1.0.0",
+  "title": "Amro Albadich",
+  "description": "Read-only: the profile, nine projects and career record of a Product Design Lead.",
+  "websiteUrl": "https://amroalbadich.eu/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://amroalbadich.eu/mcp"
+    }
+  ]
+}

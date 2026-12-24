@@ -1,2 +1,7 @@
+# Content-Signal says what the text of this site may be used for: search results, and answers an assistant gives (with a link),
+# but not the training of AI models.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+
+Sitemap: https://amroalbadich.eu/sitemap.xml

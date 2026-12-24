@@ -1,0 +1,21 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "Amro Albadich",
+    "domain": "amroalbadich.eu",
+    "logo_uri": "https://amroalbadich.eu/media/icon-180.png"
+  },
+  "web": {},
+  "apis": [
+    {
+      "type": "mcp",
+      "url": "https://amroalbadich.eu/mcp",
+      "description": "Read-only: the profile, the projects, the career record, and a search over them"
+    },
+    {
+      "type": "openapi",
+      "url": "https://amroalbadich.eu/openapi.json",
+      "description": "Read-only: the page as data and as Markdown, and a search"
+    }
+  ]
+}

@@ -14,6 +14,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json" type="application/ai-catalog+json">
+<link rel="alternate" href="/index.md" type="text/markdown" title="This page as Markdown">
+<meta name="agent:endpoint" content="https://amroalbadich.eu/.well-known/search?q={query}">
+<meta name="agent:method" content="GET">
+<meta name="agent:instructions" content="Search the projects, the career record and the profile by keywords. The answer is Markdown.">
 <script>(function(){var d=document.documentElement,q=location.search,play=false;try{var force=/[?&]opening=play\b/.test(q)||/[?&]s=/.test(q),skip=/[?&]opening=skip\b/.test(q)||/[?&]draw=/.test(q);var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;var seen=sessionStorage.getItem("aa-opening")==="1";play=!skip&&(force||!reduce&&!seen&&!location.hash);if(play&&!force)sessionStorage.setItem("aa-opening","1")}catch(e){play=false}d.classList.add(play?"is-opening":"is-opened");if(play&&!/[?&]s=/.test(q))setTimeout(function(){var P=window.Portrait;if(P&&P.fired&&!P.fired.done&&P.finishNow)P.finishNow()},3300)})();</script>
 <link rel="preload" href="media/portrait-mask.json" as="fetch" crossorigin fetchpriority="high">
 <link rel="preload" href="media/portrait-drawing.webp" as="image" type="image/webp" crossorigin fetchpriority="high">
@@ -91,9 +96,9 @@
 
   <section class="opening" id="introduction" aria-label="Introduction" data-ground>
     <div class="copy" data-copy>
-      <h1 class="name reveal" style="--i: 0">Amro Albadich</h1>
+      <h1 class="name">Amro Albadich</h1>
       <div class="copy-about">
-        <p class="role reveal" style="--i: 1">Product Design Lead</p>
+        <p class="role">Product Design Lead</p>
         <p class="facts reveal" style="--i: 2">The Hague, Netherlands&nbsp;· Full right to work in the Netherlands, no sponsorship needed</p>
       </div>
       <a class="get-cv reveal" style="--i: 3" href="media/Amro-Albadich-CV.pdf" type="application/pdf" download>Download CV (PDF)<span aria-hidden="true">↓</span></a>
@@ -949,6 +954,15 @@
         <p class="sr-status" role="status" aria-live="polite" data-copy-status></p>
         <p class="mail-help" role="status" data-mail-help hidden>No mail app opened? Write to me in <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=albadich.amro@gmail.com" target="_blank" rel="noopener">Gmail</a> or <a href="https://outlook.live.com/mail/0/deeplink/compose?to=albadich.amro@gmail.com" target="_blank" rel="noopener">Outlook</a>.</p>
       </div>
+      <form class="note" action="mailto:albadich.amro@gmail.com" method="get" data-note toolname="write_to_amro" tooldescription="Write an email to Amro Albadich about a role or a project. The form opens the person’s own mail app with the subject and the message filled in. The person checks the email and sends it themselves.">
+        <h3 class="label">Write to me here</h3>
+        <label for="note-subject">Subject</label>
+        <input id="note-subject" name="subject" type="text" required maxlength="140" autocomplete="off" toolparamdescription="What the email is about, for example the role and the company.">
+        <label for="note-body">Your message</label>
+        <textarea id="note-body" name="body" rows="4" required maxlength="1500" toolparamdescription="The message itself, in the person’s own words, with their name and how to reach them."></textarea>
+        <button type="submit" class="btn">Open in your mail app <span aria-hidden="true">→</span></button>
+        <p class="note-how">It opens with this message in it, and you send it from there. This site stores nothing.</p>
+      </form>
     </div>
     <nav class="foot" aria-labelledby="foot-title">
       <h3 class="label" id="foot-title">Work</h3>
@@ -978,6 +992,7 @@
 <script src="act.js" defer></script>
 <script src="projects.js" defer></script>
 <script src="scope.js" defer></script>
+<script>if (document.modelContext || navigator.modelContext) document.head.append(Object.assign(document.createElement("script"), { src: "agent-tools.js" }))</script>
 <script type="module" src="line.js"></script>
 </body>
 </html>

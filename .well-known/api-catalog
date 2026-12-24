@@ -1,0 +1,34 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://amroalbadich.eu/mcp",
+      "service-desc": [
+        {
+          "href": "https://amroalbadich.eu/mcp/server-card",
+          "type": "application/mcp-server-card+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://amroalbadich.eu/.well-known/agent-skills/amro-albadich-portfolio/SKILL.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://amroalbadich.eu/",
+      "service-desc": [
+        {
+          "href": "https://amroalbadich.eu/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://amroalbadich.eu/llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

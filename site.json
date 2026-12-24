@@ -1,0 +1,481 @@
+{
+  "name": "Amro Albadich",
+  "role": "Product Design Lead",
+  "url": "https://amroalbadich.eu/",
+  "facts": "The Hague, Netherlands · Full right to work in the Netherlands, no sponsorship needed.",
+  "openTo": "Open to product design, UX and UX research roles in English, in the Randstad or remote. Full right to work in the Netherlands, no sponsorship needed.",
+  "summary": [
+    "I lead user research and design end to end, from the first interview to a working product: websites, mobile apps and machine touchscreens.",
+    "I build my own prototypes with AI-assisted programming.",
+    "5 years in UX and product design.",
+    "2012 start of my visual design work.",
+    "3 languages in one till app, including Arabic right to left."
+  ],
+  "languages": [
+    "Arabic, native.",
+    "English, C1 to C2.",
+    "Dutch, A2, learning."
+  ],
+  "tools": [
+    "Figma, FigJam, Microsoft Clarity, Shopify, AI-assisted programming."
+  ],
+  "education": [
+    "Bachelor of Social Science, Communication and Media Studies, University of Dunaújváros, Hungary, 2018 to 2022; evaluated by Nuffic as comparable to a Dutch HBO bachelor’s degree.",
+    "Diploma, Cinematic Science and Arts, ASBU Training Center, 2016 to 2017.",
+    "Bachelor of Fine Arts, specialisation in Visual Communication, Damascus University, Syria, 2011 to 2015."
+  ],
+  "contact": {
+    "email": "albadich.amro@gmail.com",
+    "phone": "+31 6 27155586",
+    "linkedin": "https://www.linkedin.com/in/albadichamro/",
+    "cv": "https://amroalbadich.eu/media/Amro-Albadich-CV.pdf"
+  },
+  "projects": [
+    {
+      "number": "01",
+      "id": "map-it",
+      "title": "Map It website",
+      "kind": "Research and structure",
+      "line": "One guided page with three ways in.",
+      "question": "How can one page explain what Map It does to a buyer who gives it seconds, and earn enough trust for that buyer to describe their business?",
+      "led": "Research, site structure, copy, UX and UI, and the build through Nuxsol, my development company.",
+      "url": "https://amroalbadich.eu/#map-it",
+      "facts": [
+        "About 60 firms, Competitor test",
+        "Six kinds of buyer, Persona walkthroughs",
+        "Three structures, One chosen"
+      ],
+      "parts": [
+        {
+          "name": "Desk research",
+          "text": "Three desk studies and a competitor test. The line chosen for the site is “Your digital department”."
+        },
+        {
+          "name": "The shape of the site",
+          "text": "One guided page came out highest, 27 of 35. The scores are my judgement, not measurements."
+        },
+        {
+          "name": "The first screen",
+          "text": "Four stage cards, a headline that names the buyer’s problem, one line and one button."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/map-it-website/"
+        },
+        {
+          "label": "Visit the live project",
+          "url": "https://map-it.company/"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "id": "h8",
+      "title": "H8 touchscreen",
+      "kind": "Device interface",
+      "line": "A new interface for an espresso machine’s own screen.",
+      "question": "How can one small screen serve the person who wants an espresso in one tap and the person who shapes every second of the shot?",
+      "led": "A trial for Vellutto, my own store: research, UX and UI for the whole machine, and the build that runs on its own screen.",
+      "url": "https://amroalbadich.eu/#h8",
+      "facts": [
+        "8 people, Think-aloud sessions",
+        "31 screens, Expert review",
+        "At the machine, Field observation"
+      ],
+      "parts": [
+        {
+          "name": "Pro",
+          "text": "The plan shown as cards above the curve, with Quick, Pro and Manual behind one switch."
+        },
+        {
+          "name": "Quick",
+          "text": "For the person who wants an espresso in one tap."
+        },
+        {
+          "name": "Manual",
+          "text": "For the person who shapes every second of the shot."
+        },
+        {
+          "name": "Profiles",
+          "text": "Profiles with stages and ramps. Labels now use one word per meaning."
+        },
+        {
+          "name": "Try it here",
+          "text": "Only the screen software was replaced; the controller was not touched."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/h8-touchscreen/"
+        },
+        {
+          "label": "Try the interface",
+          "url": "https://velluttonl-dotcom.github.io/h8-screen/ui/"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "id": "lovina",
+      "title": "Lovina Baby till app",
+      "kind": "Retail app",
+      "line": "One till for selling, stock, staff and the bookkeeper.",
+      "question": "Lovina Baby is a baby clothing shop in the Netherlands. Its stock was kept on paper or in Excel, so every size and colour was counted by hand.",
+      "led": "Research with the shop, UX and UI for a till and stock app, and the build through Nuxsol, my development company.",
+      "url": "https://amroalbadich.eu/#lovina",
+      "facts": [
+        "With the shop staff, Field observation",
+        "34 screens and dialogs, Expert review",
+        "Three languages, Right to left included"
+      ],
+      "parts": [
+        {
+          "name": "The till",
+          "text": "A sale takes its items off the stock at once. Every size and colour keeps its own count."
+        },
+        {
+          "name": "The picker",
+          "text": "Size or colour can come first. After each choice it shows only what is left, with its stock."
+        },
+        {
+          "name": "Staff view",
+          "text": "Dutch, as a staff member sees it: selling and sales only."
+        },
+        {
+          "name": "العربية",
+          "text": "Arabic, with full access: the whole screen runs from right to left."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/lovina-baby/"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "id": "deposit-review",
+      "title": "Deposit Review",
+      "kind": "Business web app",
+      "line": "A web app that checks the deposit on every supplier invoice.",
+      "question": "Drinks exporters get the Dutch deposit back only with proof, and the supplier’s invoice is part of it. An invoice can add up and still bill the deposit on too many cans.",
+      "led": "Product strategy and roadmap, workflow mapping, UX and UI, and the build, for a client in the drinks trade.",
+      "url": "https://amroalbadich.eu/#deposit-review",
+      "facts": [
+        "23 findings, Audit of the first design",
+        "Six steps, From reading to approval",
+        "In use, With real invoices"
+      ],
+      "parts": [
+        {
+          "name": "",
+          "text": "Example invoice and figures."
+        },
+        {
+          "name": "",
+          "text": "Two AI models read each invoice and only copy what is printed. A value they read differently goes to a person."
+        },
+        {
+          "name": "",
+          "text": "Expected units: from 100 trays of 24 cans and 50 trays of 12."
+        },
+        {
+          "name": "",
+          "text": "Deposit units: from the quantity on the deposit line."
+        },
+        {
+          "name": "",
+          "text": "Potential difference: from the amount on the deposit line. A person decides what happens next."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/deposit-review/"
+        }
+      ]
+    },
+    {
+      "number": "05",
+      "id": "vellutto",
+      "title": "Vellutto store",
+      "kind": "Online store",
+      "line": "An espresso store redesigned around its abandoned carts.",
+      "question": "On the old store, buyers left their carts without paying. How can a store earn enough trust for someone to spend thousands on an espresso machine?",
+      "led": "Vellutto is my own online store for high-end espresso machines and grinders. I ran the research, changed the UX and UI to follow it, and rebuilt the store on Shopify, to bring abandoned carts down and conversion up. The theme, checkout, chat, WhatsApp and reviews are ready-made. I chose them and set them up.",
+      "url": "https://amroalbadich.eu/#vellutto",
+      "facts": [
+        "Talks with buyers, Interviews",
+        "Session recordings, Analytics",
+        "Store pages and menu, A/B tests, tree testing"
+      ],
+      "parts": [
+        {
+          "name": "Old store",
+          "text": "The old store, where carts were left behind. I researched what buyers need before they pay."
+        },
+        {
+          "name": "The research",
+          "text": "From talks with buyers, a competitor and market study, a review of the old store, and analytics with session recordings."
+        },
+        {
+          "name": "New store",
+          "text": "The new page puts the price beside the name, with the colours and the cart button under it."
+        },
+        {
+          "name": "Before paying",
+          "text": "Delivery, returns and warranty are answered on the product page, and buyers’ questions in the FAQ."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/vellutto/"
+        },
+        {
+          "label": "Visit the live project",
+          "url": "https://vellutto.eu/"
+        }
+      ]
+    },
+    {
+      "number": "06",
+      "id": "dial-in",
+      "title": "Dial-In Coffee",
+      "kind": "Interactive tool",
+      "line": "A recipe tool that knows what your machine does with pressure.",
+      "question": "Most brewing calculators assume a flat nine-bar shot. You say what your machine does with pressure, and you get a recipe to start from.",
+      "led": "Dial-In Coffee is my free app for Vellutto, my store. Research, the recipe model, product design, UX and UI, and the build: an iOS and Android app, a Chrome extension, the calculator on the store and the app’s website.",
+      "url": "https://amroalbadich.eu/#dial-in",
+      "facts": [
+        "In both stores, App Store and Google Play",
+        "18 brew methods, 6 roast levels",
+        "With brewers, Testing"
+      ],
+      "parts": [
+        {
+          "name": "",
+          "text": "9 bar: the flat shot most brewing calculators assume."
+        },
+        {
+          "name": "",
+          "text": "Pre-infusion: a soft start at 3 bar, then nine."
+        },
+        {
+          "name": "",
+          "text": "Taper: the pressure falls to 6 bar at the finish. The phone shows the app’s recipe for it."
+        },
+        {
+          "name": "",
+          "text": "Spring lever: a peak at 9.5 bar, then a long fall to 4. Or drag a point and make your own."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/dial-in-coffee/"
+        },
+        {
+          "label": "Visit the live project",
+          "url": "https://dialin-coffee.eu/"
+        }
+      ]
+    },
+    {
+      "number": "07",
+      "id": "scope-engineering",
+      "title": "Scope Engineering",
+      "kind": "Interactive drawing",
+      "line": "A drawing set that works like CAD software.",
+      "question": "Scope Engineering Consultants is an engineering consultancy in Dubai. Its old site opened on a drifting wall of render thumbnails, with no headline and no way to start a project.",
+      "led": "The project map, the identity system and a 22-sheet brand book, the UX and UI, and the build through Nuxsol, my development company. A direction built from the client’s own vision and the reference sites they chose.",
+      "url": "https://amroalbadich.eu/#scope-engineering",
+      "facts": [
+        "The old site, Audit",
+        "32 projects, A sheet for every one",
+        "Nine sheets, On the home page"
+      ],
+      "parts": [
+        {
+          "name": "",
+          "text": "Pen: every edge. I drew Scope’s buildings again from their own renders, layer by layer."
+        },
+        {
+          "name": "",
+          "text": "Grey marker: light and shadow."
+        },
+        {
+          "name": "",
+          "text": "Red marker: the red of Scope’s own logo, the only accent colour on the site."
+        },
+        {
+          "name": "",
+          "text": "The site is one drawing set that works like CAD software. Open 1 to 3 to see how."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/scope-engineering/"
+        },
+        {
+          "label": "Visit the live project",
+          "url": "https://scopeengineering.eu/"
+        }
+      ]
+    },
+    {
+      "number": "08",
+      "id": "scope-modelling",
+      "title": "Scope Modelling",
+      "kind": "3D and motion",
+      "line": "A tower model that builds itself, step by step.",
+      "question": "Scope Modelling is the model-making studio of the Scope group in Dubai. Its site had to show one model built from an empty sheet to lights on, and one photo was all there was of it.",
+      "led": "UX and UI that read as Scope Engineering’s sister brand, the 3D model of the tower and its renders, the 3D and motion direction, and the build through Nuxsol, my development company, including the animation that builds the model, made with AI-assisted programming. Research with buyers is planned as the next round.",
+      "url": "https://amroalbadich.eu/#scope-modelling",
+      "facts": [
+        "Five page types, Expert walkthrough",
+        "Three task personas, Retrospective review",
+        "16 stages, Shown in seven steps"
+      ],
+      "parts": [
+        {
+          "name": "",
+          "text": "The design is scaled and divided into floors and components."
+        },
+        {
+          "name": "",
+          "text": "The base is built and the building is set out on it."
+        },
+        {
+          "name": "",
+          "text": "Floors and architectural elements are 3D-printed, cleaned and test-fitted."
+        },
+        {
+          "name": "",
+          "text": "Surfaces are prepared and painted before the glazing goes in."
+        },
+        {
+          "name": "",
+          "text": "Acrylic glazing panels are cut and fitted to the openings."
+        },
+        {
+          "name": "",
+          "text": "Each floor is wired and lit; interiors, facade details and landscape follow."
+        },
+        {
+          "name": "",
+          "text": "The lighting is programmed and tested, and the model is ready for delivery."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/scope-modelling/"
+        },
+        {
+          "label": "Visit the live project",
+          "url": "https://scopemodelling.eu/"
+        }
+      ]
+    },
+    {
+      "number": "09",
+      "id": "nuxsol",
+      "title": "Nuxsol website",
+      "kind": "For people and AI",
+      "line": "One site, two readers.",
+      "question": "Nuxsol is my own company, and it sells websites that AI systems can read. A company that sells readable websites needs one of its own.",
+      "led": "Research, site structure, web design, the design system and motion rules, and the build. Research with buyers is planned as the next round.",
+      "url": "https://amroalbadich.eu/#nuxsol",
+      "facts": [
+        "45 sites, Competitor study",
+        "The live site, Expert review",
+        "Every page, With a Markdown copy"
+      ],
+      "parts": [
+        {
+          "name": "",
+          "text": "Human: the page a person sees."
+        },
+        {
+          "name": "",
+          "text": "Both: the same address, read twice. Drag the line to compare."
+        },
+        {
+          "name": "",
+          "text": "Machine: the Markdown the same address sends to an AI assistant that asks for it."
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full case study",
+          "url": "https://map-it.company/projects/nuxsol-website/"
+        },
+        {
+          "label": "Visit the live project",
+          "url": "https://nuxsol.eu/"
+        }
+      ]
+    }
+  ],
+  "career": [
+    {
+      "when": "Jul 2022 to present",
+      "role": "Product Design Lead",
+      "where": "Map-It · Netherlands, remote",
+      "text": "My independent design consultancy. I lead product design and run projects from first concept to launch, working directly with business owners, shareholders and developers to set product priorities, research with users, design the interface and oversee the build.",
+      "projects": [
+        "map-it",
+        "h8",
+        "lovina",
+        "deposit-review",
+        "scope-engineering",
+        "scope-modelling",
+        "nuxsol"
+      ]
+    },
+    {
+      "when": "Jan 2025 to present",
+      "role": "Product Design Lead & Founder",
+      "where": "Vellutto · Netherlands",
+      "text": "I founded Vellutto, a European online store for pressure-profiling espresso machines and coffee equipment. I lead its product strategy, customer research and digital product design, with the build run through Map-It.",
+      "projects": [
+        "vellutto",
+        "dial-in"
+      ]
+    },
+    {
+      "when": "Apr 2020 to Jul 2022",
+      "role": "Co-founder",
+      "where": "Finesse Media Production · Budapest, Hungary",
+      "text": "Co-founded a creative production business and ran client relationships, creative direction and project delivery across commercial film and branding. The business later became Map-It.",
+      "projects": []
+    },
+    {
+      "when": "Jan 2019 to Jul 2019",
+      "role": "Graphic and Multimedia Designer",
+      "where": "Vodafone · Hungary",
+      "text": "Helped define participant profiles and tasks for mobile and web usability tests, timed the sessions and reported navigation problems to the senior designers.",
+      "projects": []
+    },
+    {
+      "when": "Dec 2014 to Dec 2016",
+      "role": "Graphic and Web Designer",
+      "where": "Syrianobles",
+      "text": "",
+      "projects": []
+    },
+    {
+      "when": "Nov 2012 to Nov 2014",
+      "role": "Visual Designer",
+      "where": "Grand Level Inc",
+      "text": "",
+      "projects": []
+    }
+  ]
+}

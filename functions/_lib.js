@@ -1,0 +1,9 @@
+export const load=async(env,request)=>{const r=await env.ASSETS.fetch(new URL("/site.json",request.url));if(!r.ok)throw new Error(`site.json answered ${r.status}`);return r.json()};const stem=w=>w.length>5?w.replace(/(ings?|ers?|es|ed|s)$/,""):w.length>3?w.replace(/s$/,""):w;const words=s=>[...new Set((String(s||"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").match(/[a-z0-9]+/g)||[]).map(stem))];const LITTLE=new Set("a an and are as at by for from has have in is it of on or that the to was what which who with does do did he she they their about".split(" "));export const parts=site=>[{id:"introduction",title:`${site.name}, ${site.role}`,url:`${site.url}#introduction`,text:[site.facts,...site.summary,site.openTo,`Languages: ${site.languages.join(" ")}`,`Tools: ${site.tools.join(" ")}`,`Education: ${site.education.join(" ")}`].join("\n\n")},...site.projects.map(p=>({id:p.id,title:p.title,url:p.url,text:[`${p.kind}. ${p.line}`,p.question,`What I led: ${p.led}`,p.facts.join(". "),...p.parts.map(x=>x.name?`${x.name}: ${x.text}`:x.text),...p.links.map(l=>`${l.label}: ${l.url}`)].filter(Boolean).join("\n\n")})),{id:"career",title:"Career record",url:`${site.url}#career`,text:site.career.map(c=>`${c.when}: ${c.role}, ${c.where}. ${c.text}`.trim()).join("\n\n")},{id:"contact",title:"Contact",url:`${site.url}#contact`,text:`${site.openTo}
+
+Email: ${site.contact.email}
+
+Phone: ${site.contact.phone}
+
+LinkedIn: ${site.contact.linkedin}
+
+CV (PDF): ${site.contact.cv}`}];export const find=(site,query,most=5)=>{const terms=words(query).filter(w=>!LITTLE.has(w)),asked=terms.length?terms:words(query);if(!asked.length)return[];const all=parts(site).map(p=>{const title=words(p.title),text=words(p.text);return{p,score:asked.reduce((n,t)=>n+(title.some(w=>w.startsWith(t))?3:0)+(text.includes(t)?1.5:text.some(w=>w.startsWith(t))?1:0),0)/(4.5*asked.length)}});return all.filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,most)};

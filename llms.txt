@@ -1,0 +1,34 @@
+# Amro Albadich, Product Design Lead
+
+> Product Design Lead in The Hague. Open to product design, UX and UX research roles in English, in the Randstad or remote.
+
+I lead user research and design end to end, from the first interview to a working product: websites, mobile apps and machine touchscreens.
+
+## This site
+
+- [The whole page as Markdown](https://amroalbadich.eu/index.md): profile, nine projects, career record and contact details
+- [The same as data](https://amroalbadich.eu/site.json): JSON
+- [CV](https://amroalbadich.eu/media/Amro-Albadich-CV.pdf): PDF
+
+## Projects
+
+- [Map It website](https://map-it.company/projects/map-it-website/): Research and structure. One guided page with three ways in.
+- [H8 touchscreen](https://map-it.company/projects/h8-touchscreen/): Device interface. A new interface for an espresso machine’s own screen.
+- [Lovina Baby till app](https://map-it.company/projects/lovina-baby/): Retail app. One till for selling, stock, staff and the bookkeeper.
+- [Deposit Review](https://map-it.company/projects/deposit-review/): Business web app. A web app that checks the deposit on every supplier invoice.
+- [Vellutto store](https://map-it.company/projects/vellutto/): Online store. An espresso store redesigned around its abandoned carts.
+- [Dial-In Coffee](https://map-it.company/projects/dial-in-coffee/): Interactive tool. A recipe tool that knows what your machine does with pressure.
+- [Scope Engineering](https://map-it.company/projects/scope-engineering/): Interactive drawing. A drawing set that works like CAD software.
+- [Scope Modelling](https://map-it.company/projects/scope-modelling/): 3D and motion. A tower model that builds itself, step by step.
+- [Nuxsol website](https://map-it.company/projects/nuxsol-website/): For people and AI. One site, two readers.
+
+## For assistants
+
+- [Search](https://amroalbadich.eu/.well-known/search?q=research): `https://amroalbadich.eu/.well-known/search?q={query}` answers in Markdown
+- [MCP server](https://amroalbadich.eu/mcp/server-card): `https://amroalbadich.eu/mcp`, read-only, no sign-in
+- [Skill](https://amroalbadich.eu/.well-known/agent-skills/amro-albadich-portfolio/SKILL.md): how to work with this site
+
+## Contact
+
+- Email: albadich.amro@gmail.com
+- LinkedIn: https://www.linkedin.com/in/albadichamro/

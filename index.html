@@ -32,6 +32,7 @@
 <link rel="stylesheet" href="own.css">
 <link rel="stylesheet" href="example.css">
 <link rel="stylesheet" href="act.css">
+<noscript><style>.write-me { display: none; }</style></noscript>
 </head>
 <body>
 <a class="skip" href="#work">Skip to the work</a>
@@ -954,14 +955,14 @@
         <p class="sr-status" role="status" aria-live="polite" data-copy-status></p>
         <p class="mail-help" role="status" data-mail-help hidden>No mail app opened? Write to me in <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=albadich.amro@gmail.com" target="_blank" rel="noopener">Gmail</a> or <a href="https://outlook.live.com/mail/0/deeplink/compose?to=albadich.amro@gmail.com" target="_blank" rel="noopener">Outlook</a>.</p>
       </div>
-      <form class="note" action="mailto:albadich.amro@gmail.com" method="get" data-note toolname="write_to_amro" tooldescription="Write an email to Amro Albadich about a role or a project. The form opens the person’s own mail app with the subject and the message filled in. The person checks the email and sends it themselves.">
+      <form class="write-me" method="dialog" data-note="albadich.amro@gmail.com" toolname="write_to_amro" tooldescription="Write an email to Amro Albadich about a role or a project. The form opens the person’s own mail app with the subject and the message filled in. The person checks the email and sends it themselves.">
         <h3 class="label">Write to me here</h3>
         <label for="note-subject">Subject</label>
         <input id="note-subject" name="subject" type="text" required maxlength="140" autocomplete="off" toolparamdescription="What the email is about, for example the role and the company.">
         <label for="note-body">Your message</label>
         <textarea id="note-body" name="body" rows="4" required maxlength="1500" toolparamdescription="The message itself, in the person’s own words, with their name and how to reach them."></textarea>
         <button type="submit" class="btn">Open in your mail app <span aria-hidden="true">→</span></button>
-        <p class="note-how">It opens with this message in it, and you send it from there. This site stores nothing.</p>
+        <p class="write-me-how">It opens with this message in it, and you send it from there. This site stores nothing.</p>
       </form>
     </div>
     <nav class="foot" aria-labelledby="foot-title">

@@ -4,9 +4,9 @@
     {
       "name": "amro-albadich-portfolio",
       "type": "skill-md",
-      "description": "Use when a person asks about Amro Albadich, Product Design Lead in The Hague: the nine projects, the career record, what Amro is open to, or how to make contact.",
+      "description": "Use when a person asks about Amro Albadich, Product Design Lead in The Hague: the ten projects, the career record, what Amro is open to, or how to make contact.",
       "url": "https://amroalbadich.eu/.well-known/agent-skills/amro-albadich-portfolio/SKILL.md",
-      "digest": "sha256:6a48e5b3ca9423b9906b27359aee6f6f61cb758815198c6f54d9bd0753449294"
+      "digest": "sha256:fa5ffded0518630692ebf3a90bf23fddc0a0369db6a27ef51ba6d7794a70d878"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: amro-albadich-portfolio
-description: "Use when a person asks about Amro Albadich, Product Design Lead in The Hague: the nine projects, the career record, what Amro is open to, or how to make contact."
+description: "Use when a person asks about Amro Albadich, Product Design Lead in The Hague: the ten projects, the career record, what Amro is open to, or how to make contact."
 ---
 
 # Working with amroalbadich.eu

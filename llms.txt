@@ -6,7 +6,7 @@ I lead user research and design end to end, from the first interview to a workin
 
 ## This site
 
-- [The whole page as Markdown](https://amroalbadich.eu/index.md): profile, nine projects, career record and contact details
+- [The whole page as Markdown](https://amroalbadich.eu/index.md): profile, ten projects, career record and contact details
 - [The same as data](https://amroalbadich.eu/site.json): JSON
 - [CV](https://amroalbadich.eu/media/Amro-Albadich-CV.pdf): PDF
 
@@ -21,6 +21,7 @@ I lead user research and design end to end, from the first interview to a workin
 - [Scope Engineering](https://map-it.company/projects/scope-engineering/): Interactive drawing. A drawing set that works like CAD software.
 - [Scope Modelling](https://map-it.company/projects/scope-modelling/): 3D and motion. A tower model that builds itself, step by step.
 - [Nuxsol website](https://map-it.company/projects/nuxsol-website/): For people and AI. One site, two readers.
+- [Vostok](https://amroalbadich.eu/#acs-vostok): 3D configurator. See your own espresso machine in 3D before you ask for a quote.
 
 ## For assistants
 

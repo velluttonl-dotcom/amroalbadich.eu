@@ -202,6 +202,26 @@ Nuxsol is my own company, and it sells websites that AI systems can read. A comp
 
 [Read the full case study](https://map-it.company/projects/nuxsol-website/) · [Visit the live project](https://nuxsol.eu/)
 
+### 10 Vostok
+
+3D configurator. See your own espresso machine in 3D before you ask for a quote.
+
+Buyers asked for a quote on a custom espresso machine with a form. How can they see the colour, the wood and the finished machine before they ask?
+
+**What I led:** A 3D configurator for ACS and Vellutto, my own store: the UX and UI, the 3D model, made from the maker’s drawings and photos, and the build, with AI-assisted programming.
+
+- Drawings and photos, To check the 3D model
+- A real iPhone, Device testing
+- In the store, On the product page
+
+- **Old form:** The old form: every choice was a line of text. Nothing showed how the choices would look together.
+- **Colour:** The first choice turns the machine moss green. Any RAL colour can be tried, part by part.
+- **Wood:** Side panels and handles in olive wood. Each choice shows on the machine at once.
+- **Finished:** One button turns the view into a realistic picture of the finished machine.
+- **Try it here:** The real configurator. Drag the machine to turn it, then make your own.
+
+[See it in the store](https://vellutto.eu/products/acs-vostok-one-group-espresso-machine)
+
 ## Career record
 
 ### Founder, Vellutto · Netherlands

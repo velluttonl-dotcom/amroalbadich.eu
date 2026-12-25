@@ -422,6 +422,49 @@
           "url": "https://nuxsol.eu/"
         }
       ]
+    },
+    {
+      "number": "10",
+      "id": "acs-vostok",
+      "title": "Vostok",
+      "kind": "3D configurator",
+      "line": "See your own espresso machine in 3D before you ask for a quote.",
+      "question": "Buyers asked for a quote on a custom espresso machine with a form. How can they see the colour, the wood and the finished machine before they ask?",
+      "led": "A 3D configurator for ACS and Vellutto, my own store: the UX and UI, the 3D model, made from the maker’s drawings and photos, and the build, with AI-assisted programming.",
+      "url": "https://amroalbadich.eu/#acs-vostok",
+      "facts": [
+        "Drawings and photos, To check the 3D model",
+        "A real iPhone, Device testing",
+        "In the store, On the product page"
+      ],
+      "parts": [
+        {
+          "name": "Old form",
+          "text": "The old form: every choice was a line of text. Nothing showed how the choices would look together."
+        },
+        {
+          "name": "Colour",
+          "text": "The first choice turns the machine moss green. Any RAL colour can be tried, part by part."
+        },
+        {
+          "name": "Wood",
+          "text": "Side panels and handles in olive wood. Each choice shows on the machine at once."
+        },
+        {
+          "name": "Finished",
+          "text": "One button turns the view into a realistic picture of the finished machine."
+        },
+        {
+          "name": "Try it here",
+          "text": "The real configurator. Drag the machine to turn it, then make your own."
+        }
+      ],
+      "links": [
+        {
+          "label": "See it in the store",
+          "url": "https://vellutto.eu/products/acs-vostok-one-group-espresso-machine"
+        }
+      ]
     }
   ],
   "career": [
@@ -447,7 +490,8 @@
         "deposit-review",
         "scope-engineering",
         "scope-modelling",
-        "nuxsol"
+        "nuxsol",
+        "acs-vostok"
       ]
     },
     {

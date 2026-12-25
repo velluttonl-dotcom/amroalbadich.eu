@@ -16,7 +16,7 @@ I lead user research and design end to end, from the first interview to a workin
 
 I build my own prototypes with AI-assisted programming.
 
-I studied fine art in Syria but did not graduate. My bachelor’s degree is in communication and media.
+I studied fine art in Syria. My bachelor’s degree is in communication and media.
 
 5 years in UX and product design.
 
@@ -240,7 +240,7 @@ Nov 2012 to Nov 2014
 
 - Bachelor of Social Science, Communication and Media Studies, University of Dunaújváros, Hungary, 2018 to 2022; evaluated by Nuffic as comparable to a Dutch HBO bachelor’s degree.
 - Diploma, Cinematic Science and Arts, ASBU Training Center, 2015 to 2016.
-- Fine Arts, Design and Visual Communications, Damascus University, Syria, 2011 to 2016. Completed three years of coursework, not graduated.
+- Fine Arts, Design and Visual Communications, Damascus University, Syria, 2011 to 2016. Three years of coursework towards a Bachelor of Fine Arts.
 
 ## Languages
 

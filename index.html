@@ -24,11 +24,11 @@
 <link rel="icon" href="media/icon-96.png" type="image/png" sizes="96x96">
 <link rel="icon" href="media/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="media/icon-180.png">
-<link rel="stylesheet" href="line.css">
-<link rel="stylesheet" href="projects.css">
-<link rel="stylesheet" href="own.css">
-<link rel="stylesheet" href="example.css">
-<link rel="stylesheet" href="act.css">
+<link rel="stylesheet" href="line.css?v=803e66b1">
+<link rel="stylesheet" href="projects.css?v=aca70c52">
+<link rel="stylesheet" href="own.css?v=21017b58">
+<link rel="stylesheet" href="example.css?v=dbe8b8f1">
+<link rel="stylesheet" href="act.css?v=6d9bd6f3">
 <noscript><style>.write-me { display: none; }</style></noscript>
 </head>
 <body>
@@ -112,7 +112,7 @@
       <canvas width="1149" height="1368" role="img" aria-label="Pencil drawing: a sheet of paper with a rough idea, and on top of it a cursor pulling a frame open with a simple wireframe inside."></canvas>
             <div class="entry-clip" aria-hidden="true"><div class="entry-move"><svg class="portrait-ink" viewBox="0 0 1149 1368" preserveAspectRatio="none" focusable="false"><path class="entry" d="M984 1"/></svg></div></div>
     </figure>
-    <script src="opening.js"></script>
+    <script src="opening.js?v=ba9bbb24"></script>
     <script>(function(){var d=document.documentElement,P=window.Portrait,fig=document.querySelector("[data-portrait]");var O=window.Opening=new EventTarget;var t0=performance.now(),now=function(){return performance.now()};var m=O.marks={start:Math.round(t0)};var sm=/[?&]s=([0-9.]+)/.exec(location.search);O.freeze=sm?parseFloat(sm[1]):null;O.state=d.classList.contains("is-opening")?"playing":"done";var CUE_MAX=.5,CUE_MIN=.2,ALL_BY=4.2;O.cueDuration=function(){return Math.max(CUE_MIN,Math.min(CUE_MAX,ALL_BY-.08-(now()-t0)/1e3))};var entry=fig.querySelector(".portrait-ink .entry");function placeEntry(){var c=fig.querySelector("canvas"),r=c.getBoundingClientRect();if(!r.width)return;var s=1149/r.width,ep=P&&P.entryPoint?P.entryPoint():null;var ex=(ep?ep.x*s:984)+.5,ey=(ep?ep.y*s:1)+.5,t=ep?ep.tangent:[.511,.86];var figTop=r.top+window.scrollY;fig.style.setProperty("--entry-top",figTop.toFixed(2)+"px");var top=-figTop*s-4,dy=ey-top;var sx=Math.max(8,ex-dy*.74),L=Math.hypot(ex-sx,dy)/3,a=[.6,.8];var f=function(v){return Math.round(v*100)/100};var P0=[sx,top],P1=[sx+a[0]*L,top+a[1]*L],P2=[ex-t[0]*L,ey-t[1]*L],P3=[ex,ey];var wJoin=1.2,wTop=Math.max(wJoin,1.2*Math.min(1,Math.max(.78,innerWidth/1440))*s);var N=48,Lp=[],Rp=[];var B=function(u2){var v=1-u2;return[v*v*v*P0[0]+3*v*v*u2*P1[0]+3*v*u2*u2*P2[0]+u2*u2*u2*P3[0],v*v*v*P0[1]+3*v*v*u2*P1[1]+3*v*u2*u2*P2[1]+u2*u2*u2*P3[1]]};for(var i=0;i<=N;i++){var u=i/N,p=B(u),q0=B(Math.max(0,u-.01)),q1=B(Math.min(1,u+.01));var dx=q1[0]-q0[0],dy2=q1[1]-q0[1],l=Math.hypot(dx,dy2)||1,sm2=u*u*(3-2*u);var h=(wTop+(wJoin-wTop)*sm2)/2;Lp.push([p[0]-dy2/l*h,p[1]+dx/l*h]);Rp.push([p[0]+dy2/l*h,p[1]-dx/l*h])}var pd="M"+f(Lp[0][0])+" "+f(Lp[0][1]);for(i=1;i<=N;i++)pd+="L"+f(Lp[i][0])+" "+f(Lp[i][1]);pd+="A"+f(wJoin/2)+" "+f(wJoin/2)+" 0 0 1 "+f(Rp[N][0])+" "+f(Rp[N][1]);for(i=N-1;i>=0;i--)pd+="L"+f(Rp[i][0])+" "+f(Rp[i][1]);entry.setAttribute("d",pd+"Z");O.entry={start:[sx,top],end:[ex,ey],imageScale:s}}try{placeEntry()}catch(e){console.error(e)}addEventListener("resize",function(){try{placeEntry()}catch(e){}});if(O.freeze!==null){var S=O.freeze,FACE=1.454,DONE=3.576,ease=function(x){return 1-Math.pow(1-x,3)};var k=Math.min(1,S/.09);var wipe=(1-ease(k))*100;fig.querySelector(".entry-clip").style.cssText="animation:none;transform:translateY("+(-wipe).toFixed(3)+"%)";fig.querySelector(".entry-move").style.cssText="animation:none;transform:translateY("+wipe.toFixed(3)+"%)";d.classList.add("is-frozen");[].forEach.call(document.querySelectorAll(".reveal"),function(el){var i=parseFloat(getComputedStyle(el).getPropertyValue("--i"))||0;var p=Math.max(0,Math.min(1,(S-FACE-i*.045)/.32)),e=ease(p);el.style.transition="none";el.style.animation="none";el.style.opacity=e.toFixed(3);el.style.transform="translate3d(0,"+(10*(1-e)).toFixed(2)+"px,0)"});O.state=S>=DONE?"cue":"playing";O.freezeCue=S>=DONE?Math.min(1,(S-DONE)/Math.max(CUE_MIN,Math.min(CUE_MAX,ALL_BY-.08-DONE))):0;return}var listening=false,evs=["wheel","touchstart","pointerdown","keydown","scroll"];var stop=function(e){O.finish(e.type)};function unlisten(){if(!listening)return;listening=false;evs.forEach(function(n){removeEventListener(n,stop,{capture:true})})}function settle(){O.state="done";unlisten();d.classList.add("is-opened")}O.finish=function(why){if(O.state==="done")return;m.finish=Math.round(now());O.why=why;if(P)P.finishNow();d.classList.add("is-copy-in","is-finished");settle();O.dispatchEvent(new Event("finish"))};O.cueDrawn=function(){if(O.state==="done")return;m.cueDrawn=Math.round(now());settle()};if(O.state!=="playing"||!P){if(P)P.finishNow();O.state="playing";O.finish(P?"end state":"no portrait script");return}listening=true;evs.forEach(function(n){addEventListener(n,stop,{passive:true,capture:true})});P.on("facedone",function(){m.facedone=Math.round(now());if(O.state==="playing")d.classList.add("is-copy-in")});P.on("done",function(){m.done=Math.round(now());if(O.state!=="playing")return;d.classList.add("is-copy-in");O.state="cue";O.dispatchEvent(new Event("cue"))});P.start();P.ready.then(function(){m.portraitReady=Math.round(now());var list=fig.getAnimations?fig.getAnimations({subtree:true}).filter(function(a){return/^op-wipe/.test(a.animationName)}):[];if(!list.length||list[0].playState!=="running")return;var left=300-(list[0].currentTime||0);if(left>40)list.forEach(function(a){a.updatePlaybackRate(left/40)})});setTimeout(function(){O.finish("deadline")},ALL_BY*1e3)})();</script>
   </section>
 
@@ -344,7 +344,7 @@
             <button type="button" aria-pressed="true" data-src="media/h8-pro-2x.webp" data-spot="68 11 30.4 8" data-cam="55 8 45" data-alt="The new H8 interface: the Pro home screen with the profile list, the plan and the Start button." data-host="Preview · 1024 × 600" data-text="The plan shown as cards above the curve, with Quick, Pro and Manual behind one switch.">Pro</button>
             <button type="button" aria-pressed="false" data-src="media/h8-quick-2x.webp" data-spot="1.8 20 32.2 26.8" data-cam="0 12 46" data-alt="The Quick screen: four drinks as large tiles, each with its volume, and the Start button." data-host="Preview · 1024 × 600" data-text="For the person who wants an espresso in one tap.">Quick</button>
             <button type="button" aria-pressed="false" data-src="media/h8-manual-2x.webp" data-spot="82.6 10.6 15.8 71" data-cam="51 8 49" data-alt="The Manual screen: a pressure slider on the right, the empty curve, the live values and the Start button." data-host="Preview · 1024 × 600" data-text="For the person who shapes every second of the shot.">Manual</button>
-            <button type="button" aria-pressed="false" data-src="media/h8-profiles-2x.webp" data-spot="41.8 10.8 57 39.2" data-cam="41 9 47" data-alt="The profile editor: the steps of the Espresso profile, each with its time, ramp, pressure and temperature, and a preview of the curve." data-host="Preview · 1024 × 600" data-text="Profiles with stages and ramps. Labels now use one word per meaning.">Profiles</button>
+            <button type="button" aria-pressed="false" data-src="media/h8-profiles-2x.webp" data-spot="41.8 10.8 57 39.2" data-cam="40.8 9 59.2" data-alt="The profile editor: the steps of the Espresso profile, each with its time, ramp, pressure and temperature, and a preview of the curve." data-host="Preview · 1024 × 600" data-text="Profiles with stages and ramps. Labels now use one word per meaning.">Profiles</button>
             <button type="button" class="is-live" aria-pressed="false" data-live="https://velluttonl-dotcom.github.io/h8-screen/ui/" data-host="Live · 1024 × 600" data-text="Only the screen software was replaced; the controller was not touched.">Try it here</button>
           </div>
           <p class="caption" data-says aria-live="polite">The plan shown as cards above the curve, with Quick, Pro and Manual behind one switch.</p>
@@ -542,8 +542,8 @@
           <div class="tabs" role="group" aria-label="Vellutto store, its parts">
             <button type="button" data-cam="33 15 66" aria-pressed="false" data-src="media/vellutto-old.webp" data-alt="The old product page of the WPM Primus, in Dutch: a small title above a large dark photo of the machine, with no price in view." data-host="Preview · Product page" data-text="The old store, where carts were left behind. I researched what buyers need before they pay." data-rest="2.5 4 95">Old store</button>
             <button type="button" aria-pressed="false" data-board="vellutto-why" data-host="What the research showed, and what I changed" data-text="From talks with buyers, a competitor and market study, a review of the old store, and analytics with session recordings.">The research</button>
-            <button type="button" data-cam="51 22 49" aria-pressed="true" data-face data-spot="64.4 30 34.8 46.5" data-src="media/vellutto-new.webp" data-alt="The new product page of the WPM Primus: photos on the left, and the name, the price, two colours and Add to cart on the right." data-host="Preview · Product page" data-text="The new page puts the price beside the name, with the colours and the cart button under it.">New store</button>
-            <button type="button" aria-pressed="false" data-board="vellutto-ask" data-host="Preview · Product page and FAQ" data-text="Delivery, returns and warranty are answered on the product page, and buyers’ questions in the FAQ.">Before paying</button>
+            <button type="button" data-cam="51 22 49" aria-pressed="true" data-face data-spot="64.4 24.8 34.8 49.6" data-src="media/vellutto-new.webp" data-alt="The new product page of the WPM Primus: photos on the left, and the name, the price, two colours and Add to cart on the right." data-host="Preview · Product page" data-text="The new page puts the price beside the name, with the colours and the cart button under it.">New store</button>
+            <button type="button" aria-pressed="false" data-spot="4.5 7.5 77 69" data-board="vellutto-ask" data-host="Preview · Product page and FAQ" data-text="Delivery, returns and warranty are answered on the product page, and buyers’ questions in the FAQ.">Before paying</button>
           </div>
           <p class="caption" data-says aria-live="polite">The new page puts the price beside the name, with the colours and the cart button under it.</p>
         </div>
@@ -986,11 +986,11 @@
 </footer>
 
 <svg id="line" aria-hidden="true" focusable="false"></svg>
-<script src="site.js" defer></script>
-<script src="example.js" defer></script>
-<script src="act.js" defer></script>
-<script src="projects.js" defer></script>
-<script src="scope.js" defer></script>
-<script type="module" src="line.js"></script>
+<script src="site.js?v=6180f1e4" defer></script>
+<script src="example.js?v=10f875a9" defer></script>
+<script src="act.js?v=5494e6ef" defer></script>
+<script src="projects.js?v=3fbe870a" defer></script>
+<script src="scope.js?v=284323fa" defer></script>
+<script type="module" src="line.js?v=9d9aa1ed"></script>
 </body>
 </html>

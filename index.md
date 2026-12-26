@@ -260,7 +260,7 @@ Nov 2012 to Nov 2014
 
 - Bachelor of Social Science, Communication and Media Studies, University of Dunaújváros, Hungary, 2018 to 2022; evaluated by Nuffic as comparable to a Dutch HBO bachelor’s degree.
 - Diploma, Cinematic Science and Arts, ASBU Training Center, 2015 to 2016.
-- Fine Arts, Design and Visual Communications, Damascus University, Syria, 2011 to 2016. Three years of coursework towards a Bachelor of Fine Arts.
+- Bachelor of Fine Arts coursework, Design and Visual Communications, Damascus University, Syria, 2011 to 2016. Three years.
 
 ## Languages
 

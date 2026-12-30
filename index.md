@@ -52,7 +52,7 @@ Device interface. A new interface for an espresso machine’s own screen.
 
 How can one small screen serve the person who wants an espresso in one tap and the person who shapes every second of the shot?
 
-**What I led:** A trial for Vellutto, my own store: research, UX and UI for the whole machine, and the build that runs on its own screen.
+**What I led:** Research, UX and UI for the whole machine, and the build: a trial that runs on the machine’s own screen.
 
 - 8 people, Think-aloud sessions
 - 31 screens, Expert review
@@ -130,7 +130,7 @@ Interactive tool. A recipe tool that knows what your machine does with pressure.
 
 Most brewing calculators assume a flat nine-bar shot. You say what your machine does with pressure, and you get a recipe to start from.
 
-**What I led:** Dial-In Coffee is my free app for Vellutto, my store. Research, the recipe model, product design, UX and UI, and the build: an iOS and Android app, a Chrome extension, the calculator on the store and the app’s website.
+**What I led:** Dial-In Coffee is my free app. Research, the recipe model, product design, UX and UI, and the build: an iOS and Android app, a Chrome extension, an online calculator and the app’s website.
 
 - In both stores, App Store and Google Play
 - 18 brew methods, 6 roast levels
@@ -208,7 +208,7 @@ Nuxsol is my own company, and it sells websites that AI systems can read. A comp
 
 Buyers asked for a quote on a custom espresso machine with a form. How can they see the colour, the wood and the finished machine before they ask?
 
-**What I led:** A 3D configurator for ACS and Vellutto, my own store: the UX and UI, the 3D model, made from the maker’s drawings and photos, and the build, with AI-assisted programming.
+**What I led:** A 3D configurator for the ACS Vostok: the UX and UI, the 3D model, made from the maker’s drawings and photos, and the build, with AI-assisted programming.
 
 - Drawings and photos, To check the 3D model
 - A real iPhone, Device testing

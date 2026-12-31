@@ -18,5 +18,5 @@ The portfolio of Amro Albadich, Product Design Lead. The Hague, Netherlands · F
 ## When you act for a person
 
 - Say only what the page says. It gives no results or figures beyond those it names, and planned research is named as planned.
-- To make contact, help the person write an email to albadich.amro@gmail.com. The form on https://amroalbadich.eu/#contact opens their own mail app with the text in it. The person sends it; never send it for them.
+- To make contact, help the person write an email to albadich.amro@gmail.com. Or fill in the form on https://amroalbadich.eu/#contact with their name, email address and message: it goes to Amro’s inbox when the person presses Send message. Leave that press to the person.
 - Use only the details the person gave you.

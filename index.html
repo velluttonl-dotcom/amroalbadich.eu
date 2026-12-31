@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="line.css?v=154cf887">
 <link rel="stylesheet" href="projects.css?v=aca70c52">
 <link rel="stylesheet" href="own.css?v=a682cc20">
-<link rel="stylesheet" href="example.css?v=dbe8b8f1">
+<link rel="stylesheet" href="example.css?v=2f7c08cd">
 <link rel="stylesheet" href="act.css?v=ca2fdaad">
 <noscript><style>.write-me { display: none; }</style></noscript>
 </head>
@@ -1031,14 +1031,28 @@
         <p class="sr-status" role="status" aria-live="polite" data-copy-status></p>
         <p class="mail-help" role="status" data-mail-help hidden>No mail app opened? Write to me in <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=albadich.amro@gmail.com" target="_blank" rel="noopener">Gmail</a> or <a href="https://outlook.live.com/mail/0/deeplink/compose?to=albadich.amro@gmail.com" target="_blank" rel="noopener">Outlook</a>.</p>
       </div>
-      <form class="write-me" method="dialog" data-note="albadich.amro@gmail.com" toolname="write_to_amro" tooldescription="Write an email to Amro Albadich about a role or a project. The form opens the person’s own mail app with the subject and the message filled in. The person checks the email and sends it themselves.">
-        <h3 class="label">Write to me here</h3>
-        <label for="note-subject">Subject</label>
-        <input id="note-subject" name="subject" type="text" required maxlength="140" autocomplete="off" toolparamdescription="What the email is about, for example the role and the company.">
-        <label for="note-body">Your message</label>
-        <textarea id="note-body" name="body" rows="4" required maxlength="1500" toolparamdescription="The message itself, in the person’s own words, with their name and how to reach them."></textarea>
-        <button type="submit" class="btn">Open in your mail app <span aria-hidden="true">→</span></button>
-        <p class="write-me-how">It opens with this message in it, and you send it from there. This site stores nothing.</p>
+      <form class="write-me" method="dialog" data-note="albadich.amro@gmail.com" toolname="write_to_amro" tooldescription="Send a message to Amro Albadich about a role or a project. The form is filled in for the person, who checks it and presses Send message. It goes to Amro’s inbox, and Amro replies by email.">
+        <h3 class="label">Send me a message</h3>
+        <div class="field">
+          <label for="note-name">Your name</label>
+          <input id="note-name" name="name" type="text" required autocomplete="name" aria-describedby="note-name-wrong" toolparamdescription="The person’s own name.">
+          <p class="wrong" id="note-name-wrong" hidden></p>
+        </div>
+        <div class="field">
+          <label for="note-email">Your email</label>
+          <input id="note-email" name="email" type="email" required autocomplete="email" aria-describedby="note-email-wrong" toolparamdescription="The person’s email address. Amro replies to it.">
+          <p class="wrong" id="note-email-wrong" hidden></p>
+        </div>
+        <div class="field">
+          <label for="note-message">Your message</label>
+          <textarea id="note-message" name="message" rows="5" required aria-describedby="note-message-wrong" toolparamdescription="The message itself, in the person’s own words, for example the role and the company."></textarea>
+          <p class="wrong" id="note-message-wrong" hidden></p>
+        </div>
+        <div class="write-me-trap" aria-hidden="true"><label for="note-trap">Leave this empty</label><input id="note-trap" name="leave_empty" type="text" form="" tabindex="-1" autocomplete="off"></div>
+        <button type="submit" class="btn"><span data-note-button>Send message</span> <span aria-hidden="true">→</span></button>
+        <p class="write-me-how" data-note-how>It goes straight to my inbox. I use your name and address only to reply.</p>
+        <p class="write-me-said" role="status" data-note-said></p>
+        <p class="write-me-ways" data-note-ways hidden>Or by email: <a data-way="mail">your mail app</a>, <a data-way="gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=albadich.amro@gmail.com" target="_blank" rel="noopener">Gmail</a> or <a data-way="outlook" href="https://outlook.live.com/mail/0/deeplink/compose?to=albadich.amro@gmail.com" target="_blank" rel="noopener">Outlook</a>.</p>
       </form>
     </div>
     <nav class="foot" aria-labelledby="foot-title">
@@ -1065,7 +1079,7 @@
 </footer>
 
 <svg id="line" aria-hidden="true" focusable="false"></svg>
-<script src="site.js?v=6180f1e4" defer></script>
+<script src="site.js?v=906f4b31" defer></script>
 <script src="example.js?v=ce1fc40f" defer></script>
 <script src="act.js?v=46155ab6" defer></script>
 <script src="projects.js?v=536638a6" defer></script>
